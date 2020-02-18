@@ -1,5 +1,3 @@
 # Sacrifice Remix Wiki
-### This is a custom mod for Risk of Rain 2.
-Please review the README.md for details, the wiki may be updated later with more in-depth topics.
-
-https://thunderstore.io/package/drizzlx/SacrificeRemix/
+### A custom mod for Risk of Rain 2 that's available on [Thunderstore](https://thunderstore.io/package/drizzlx/SacrificeRemix/).
+Please review the README.md for details; the wiki may be updated later with more in-depth topics.
